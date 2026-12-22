@@ -1,0 +1,31 @@
+:root{color-scheme:light;--ink:#142e32;--field:#fafbf7;--pine:#005e58;--line:#ccd9d3;--muted:#40575a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--field);color:var(--ink);font:1.08rem/1.65 system-ui,-apple-system,Segoe UI,sans-serif}
+a{color:var(--pine);text-underline-offset:4px;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+a:focus-visible{outline:3px solid #bb6123;outline-offset:5px}
+header,main,footer{width:min(1100px,89%);margin:auto}
+header,footer,nav,.mark{display:flex;gap:1.5rem;align-items:center;flex-wrap:wrap}
+header,footer{justify-content:space-between;padding:1.55rem 0}
+header{border-bottom:1px solid var(--line)}
+.mark{font-weight:740;font-size:1.14rem;letter-spacing:-.045em;color:var(--ink);gap:.7rem;text-decoration:none}
+nav,footer{font-size:.93rem}
+nav a{color:var(--ink);text-decoration:none}
+nav a[aria-current],nav a:hover{color:var(--pine);text-decoration:underline;text-underline-offset:7px}
+h1,h2,p{margin:0}
+h1,h2{font-weight:500;line-height:1.08;letter-spacing:-.045em;text-wrap:balance}
+h1{font:normal clamp(2.8rem,6vw,5.25rem)/1.03 Georgia,serif;letter-spacing:-.055em}
+h2{font-size:clamp(1.4rem,3vw,1.85rem)}
+p{color:var(--muted);max-width:66ch}
+.intro{display:grid;grid-template-columns:1.4fr 1fr;align-items:center;gap:5%;padding:clamp(3rem,7vw,6rem) 0}
+.intro svg{display:block;width:100%;height:auto}
+.kicker{font-size:.87rem;letter-spacing:.12em;text-transform:uppercase;color:var(--pine);font-weight:700;margin-bottom:1.4rem}
+.intro p:not(.kicker){margin:1.5rem 0;font-size:1.17rem;max-width:49ch}
+.links{display:flex;gap:1.35rem;flex-wrap:wrap}
+section{display:grid;grid-template-columns:1fr 1.65fr;gap:4%;border-top:1px solid var(--line);padding:2.2rem 0}
+article{max-width:780px;padding:4rem 0 2.75rem;margin:auto}
+article h1{font-size:clamp(2.9rem,6vw,4.6rem)}
+article h2{margin:2rem 0 .7rem}
+article p{margin-top:.8rem}
+footer{margin-top:2rem;border-top:1px solid var(--line);color:var(--muted);padding-bottom:2.4rem}
+@media(max-width:710px){.intro,section{display:block}.intro svg{max-width:350px;margin:2.5rem auto 0}h2{margin-bottom:.9rem}header,footer{gap:1rem}nav{gap:1.15rem}section{padding:1.8rem 0}article{padding:2.6rem 0 1rem}}
